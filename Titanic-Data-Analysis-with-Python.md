@@ -1,0 +1,4 @@
+In order to improve my data analysis skills, I recently took the "Intro to Data Analysis" course on Udacity. The focus of this course was to understand the data analysis process using Python and the following libraries: NumPy, Pandas, Matplotlib. With a basic background in python and separately in data analysis, this was a great intro into wrangling/modifying data, investigating relationships, and creating useful insights to share. My code from the coursework quizzes can be found in other notebooks([Section 1 code](https://github.com/shibby576/data_sandbox/blob/master/Udacity_Data_Analysis/Udacity_Data_Anlysis_Code.ipynb), [Section 2 code](https://github.com/shibby576/data_sandbox/blob/master/Udacity_Data_Analysis/Udacity_DA_Pandas_Numpy.ipynb)), they are a combination of my own code from quizzes and code copied from the lectures. 
+
+
+[on to the titanic analysis!]
