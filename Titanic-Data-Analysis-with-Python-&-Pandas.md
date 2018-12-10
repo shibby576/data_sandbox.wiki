@@ -15,4 +15,13 @@ From prior experience, I knew gender was also a very important aspect of passeng
 My biggest takeaway from data wrangling comes back to the ease of reading data into a dataframe. After making a number of mistakes updating values in the dataframe, i could easily just reread the data, updating the dataframe. Doing something similar in excel would be much bigger pain. 
 
 ### Dive Deep
-With the data in a good place, I grouped the data into different subsets then applied the ".hist()", ".count", and ".size()" methods to dive a little deeper into how the data elements related to each other. Looking at a histogram of the ages of passengers, grouped by Survivors, you can see that the ages of survivors (in orange) are skewed towards the lower end. Also, its also clear here given the large blue spike that many of the age NaNs were in the group that did not survive. ![Screen-Shot-2018-12-10-at-11-28-38-AM](https://ibb.co/k6cFzR3)
+With the data in a good place, I grouped the data into different subsets then applied the ".hist()", ".count", and ".size()" methods to dive a little deeper into how the data elements related to each other. Looking at a histogram of the ages of passengers, grouped by Survivors, you can see that the ages of survivors (in orange) are skewed towards the lower end. Also, its also clear here given the large blue spike that many of the age NaNs were in the group that did not survive. ![Screen-Shot-2018-12-10-at-11-28-38-AM](https://i.ibb.co/cXTdRGb/Screen-Shot-2018-12-10-at-11-28-38-AM.png)
+
+Looking at the number of survivors grouped by gender also shows some interesting insight, suggesting that a much higher proportion of women survived that men.
+![Screen-Shot-2018-12-10-at-11-31-19-AM](https://i.ibb.co/Xy4V69w/Screen-Shot-2018-12-10-at-11-31-19-AM.png)
+
+Finally, I looked into the class in which each passenger was traveling in, with the hypothesis that higher classes tended to survive more. Grouping the data into survived and class then running the ".size()" method shows that at a glance, that higher proportions of upper classes survived. 
+![Screen-Shot-2018-12-10-at-11-33-17-AM](https://i.ibb.co/jvt9xLn/Screen-Shot-2018-12-10-at-11-33-17-AM.png)
+
+Class, Gender, and Age definitely seemed to be major factors in whether or not a passenger survived, but what was more important was the ease in which Pandas allowed me to do this analysis. In 8 lines of sloppy code I was able to get valuable insights into this data, which would have taken much longer with other tools. I plan to do other projects and write about my experience learning these new tools, so keep a look out for other articles!
+
