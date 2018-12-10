@@ -6,3 +6,10 @@ I chose the Titanic data set for this project because I was already familiar wit
 
 ### Import and Explore
 I started by reading the CSV into a pandas dataframe and using the ".head()" and ".describe()" methods to get a sense of what the data looked like. Having already worked with the data set before, I had a sense what the data looked like, however I was really impressed with easy it was to get high-level information about the data. Also, although the Titanic data set is rather small, I was surprised to see how quickly it could be read into a dataframe and used. ![Screen-Shot-2018-12-10-at-9-59-40-AM](https://i.ibb.co/KwDfJ2b/Screen-Shot-2018-12-10-at-9-59-40-AM.png)
+
+### Wrangle
+From my past experience, I knew age would be a major factor in survival of passengers, but what I pandas made super easy to spot in the image above was that there were over 170 ages missing from the data set (by looking at the difference in count for PassengerID and Age). I decided this is the data point that I would test my wrangling skills out on. 
+
+From prior knowledge, I knew gender was also a very important aspect of passenger survival, so I started by finding the mean age of men and women separately, with the intention of filling in the NaN ages for each gender with their respective mean. I successfully grouped the data by gender and retrieved the average of each, finding that the mean age of both genders was around 30. I personally had the most issues with this step of the process as 
+
+[WIP]
